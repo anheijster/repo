@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Bienvenido a Mi Página Web</h1>
+            <p class="subtitle">Una página interactiva con JavaScript</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Contador Interactivo</h2>
+                <div class="counter-display">
+                    <span id="counter">0</span>
+                </div>
+                <div class="button-group">
+                    <button id="decrementBtn" class="btn btn-danger">-</button>
+                    <button id="resetBtn" class="btn btn-secondary">Reset</button>
+                    <button id="incrementBtn" class="btn btn-success">+</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Formulario de Contacto</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje:</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar</button>
+                </form>
+                <div id="formMessage" class="message"></div>
+            </section>
+
+            <section class="card">
+                <h2>Lista de Tareas</h2>
+                <div class="todo-input">
+                    <input type="text" id="todoInput" placeholder="Escribe una tarea...">
+                    <button id="addTodoBtn" class="btn btn-primary">Agregar</button>
+                </div>
+                <ul id="todoList" class="todo-list"></ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Mi Página Web. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
